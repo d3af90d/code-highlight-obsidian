@@ -1,0 +1,24 @@
+:root {
+    --highlight-bg-d3af90d: yellow;
+    --highlight-fg-d3af90d: black;
+}
+
+.highlighted-code-d3af90d {
+    background-color: var(--highlight-bg-d3af90d);
+    color: var(--highlight-fg-d3af90d);
+}
+
+.hidden-marker-d3af90d {
+    display: none;
+}
+
+.settings-preview-d3af90d {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

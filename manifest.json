@@ -1,0 +1,10 @@
+{
+	"id": "code-highlight-d3af90d",
+	"name": "Code Highlight",
+	"version": "0.1.0",
+	"minAppVersion": "0.15.0",
+	"description": "Highlight text inside code blocks using Dradis-like or custom delimiters.",
+	"author": "0xd3af90d",
+	"authorUrl": "https://github.com/d3af90d",
+	"isDesktopOnly": false
+}
